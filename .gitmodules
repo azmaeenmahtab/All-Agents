@@ -1,0 +1,3 @@
+[submodule "basic-agent"]
+	path = basic-agent
+	url = https://github.com/azmaeenmahtab/ADK-AGENTS.git
